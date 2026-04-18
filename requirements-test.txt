@@ -1,0 +1,20 @@
+﻿# Test dependencies for Arbitrage System v2.0
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.0
+pytest-timeout>=2.1.0
+
+# HTTP mocking
+responses>=0.23.0
+aioresponses>=0.7.0
+
+# Code quality
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
+pre-commit>=3.0.0
+
+# Test utilities
+factory-boy>=3.3.0
+freezegun>=1.2.0

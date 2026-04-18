@@ -1,0 +1,40 @@
+# Default configuration for Arbitrage System v2.0
+
+env: development
+log_level: INFO
+
+trading:
+  poll_interval_ms: 1000
+  max_concurrent_trades: 5
+  execution_timeout_s: 30
+  restart_delay_s: 5
+  dry_run: true
+  min_profit_threshold: 0.02
+  max_slippage: 0.01
+
+circuit_breaker:
+  max_drawdown: 0.05
+  max_latency_ms: 500
+  max_consecutive_loss: 3
+  max_errors_per_minute: 10
+
+risk_limits:
+  max_position_size: 1000.0
+  max_daily_loss: 100.0
+  max_trades_per_hour: 10
+  max_exposure_per_market: 500.0
+
+exchanges:
+  kalshi:
+    enabled: true
+    base_url: https://api.elections.kalshi.com
+    timeout_seconds: 30
+    rate_limit_per_minute: 60
+    retry_attempts: 3
+  
+  polymarket:
+    enabled: true
+    base_url: https://clob.polymarket.com
+    timeout_seconds: 30
+    rate_limit_per_minute: 60
+    retry_attempts: 3

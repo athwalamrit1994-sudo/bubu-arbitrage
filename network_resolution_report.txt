@@ -1,0 +1,4 @@
+Network Resolution: 2026-04-17T16:42:21.747075
+Status: PASS - No restrictions found
+Kalshi API: Migrated to api.elections.kalshi.com
+Polymarket API: Working as expected

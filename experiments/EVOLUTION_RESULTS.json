@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-04-14T22:49:30.934715",
+  "results": [
+    {
+      "name": "arb_optimizer",
+      "initial_score": -1.5,
+      "best_score": -0.48,
+      "improvement": 1.02,
+      "improvement_steps": [
+        1
+      ]
+    },
+    {
+      "name": "fetch_optimizer",
+      "initial_score": 0.4,
+      "best_score": 0.4,
+      "improvement": 0.0,
+      "improvement_steps": []
+    },
+    {
+      "name": "pipeline_optimizer",
+      "initial_score": 0.5,
+      "best_score": 0.5,
+      "improvement": 0.0,
+      "improvement_steps": []
+    }
+  ]
+}

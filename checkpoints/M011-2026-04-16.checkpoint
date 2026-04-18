@@ -1,0 +1,40 @@
+# M011 Fee Calculator v2 - COMPLETE
+
+## Status: ✅ PASS
+
+### Files Created
+- `src/core/fee_calculator.py` (16,578 bytes) - Comprehensive fee calculator
+- `src/core/__init__.py` (539 bytes) - Module exports
+- `tests/unit/test_fee_calculator.py` (8,595 bytes) - Unit tests
+
+### Features Implemented
+1. **Multi-tier fee structures** - Volume-based discount tiers
+2. **Fee type support:**
+   - MAKER/TAKER trading fees
+   - WITHDRAWAL/DEPOSIT fees
+   - NETWORK fees
+   - SPREAD costs
+   - SLIPPAGE estimation
+   - FUNDING rates
+
+3. **Exchange configurations:**
+   - Kalshi: 0% maker, 0.5% taker
+   - Polymarket: 0.1% maker, 0.3% taker
+   - Binance: Tiered with BNB discount
+
+4. **Cost comparison** - Side-by-side exchange fee analysis
+5. **Net profit calculation** - Including all fee types
+
+### Key Classes
+- `FeeCalculator` - Main calculator with volume tracking
+- `ExchangeFeeStructure` - Per-exchange fee configuration  
+- `TradeCost` - Complete cost breakdown per trade
+- `CostComparison` - Multi-exchange comparison result
+
+### Integration
+- Used by `ArbDetector` for fee-aware profit calculation
+- Supports tiered volume discounts
+- Thread-safe for concurrent trading
+
+## Next Milestone
+**M012: Position Manager** - Track positions across exchanges

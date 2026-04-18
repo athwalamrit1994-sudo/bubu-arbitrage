@@ -1,0 +1,40 @@
+```python
+<<<<<<< SEARCH
+            if best_match and best_score >= min_similarity:
+            # Get PM price
+            p_yes = 0.5
+            for outcome in best_match.get("outcomes", []):
+                if outcome.get("name", "").lower() == "yes":
+                    p_yes = float(outcome.get("price", 0.5))
+            
+            spread = abs(p_yes - k_yes)
+            
+            if spread >= min_spread:
+                # Naive fee calculation
+                gross_profit = spread
+                fees = 0.10  # Flat 10%
+                net_profit = gross_profit - fees
+=======
+            if best_match and best_score >= min_similarity:
+            # Get PM price with validation
+            p_yes = 0.5
+            for outcome in best_match.get("outcomes", []):
+                if outcome.get("name", "").lower() == "yes":
+                    p_yes = float(outcome.get("price", 0.5))
+            
+            spread = abs(p_yes - k_yes)
+            
+            # Adaptive threshold based on match confidence
+            adjusted_min_spread = min_spread * (1.1 - best_score * 0.2)
+            
+            if spread >= adjusted_min_spread:
+                # Accurate fee calculation
+                kalshi_fee = 0.01  # 1% total
+                pm_fee = 0.02      # 2% taker
+                slippage = 0.005 * (1 + 1/(best_match.get("volume", 100000) / 100000))  # Lower volume = more slippage
+                
+                gross_profit = spread
+                total_fees = kalshi_fee + pm_fee + slippage
+                net_profit = gross_profit - total_fees
+>>>>>>> REPLACE
+```

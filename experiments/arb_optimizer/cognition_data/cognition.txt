@@ -1,0 +1,60 @@
+
+============================================================
+Title: Prediction Market Arbitrage
+Tags: arbitrage, basics, pm
+Content:
+Arbitrage exploits price differences for the same event. Key: (1) same outcome priced differently, (2) both settle to same result, (3) fees < profit, (4) sufficient liquidity.
+
+============================================================
+Title: Kalshi Fees
+Tags: kalshi, fees
+Content:
+Kalshi: 0.5% trading + 0.5% settlement = 1% total. Fast settlement (hours). Prices 0.01-0.99.
+
+============================================================
+Title: Polymarket Fees
+Tags: polymarket, fees
+Content:
+Polymarket: 2% taker fee. Can take days to settle. Prices 0-1 (probabilities).
+
+============================================================
+Title: Entity Extraction
+Tags: matching, entities
+Content:
+Extract named entities (player names, teams, events) for matching. Use NER or keyword lists.
+
+============================================================
+Title: Fee Model
+Tags: fees, profit
+Content:
+Net = gross_spread - 1% (Kalshi) - 2% (PM) - slippage. Break-even ~3.5%. Profitable >5%.
+
+============================================================
+Title: Adaptive Thresholds
+Tags: thresholds, adaptive
+Content:
+Adjust thresholds based on: volatility, time to expiration, historical win rate.
+
+============================================================
+Title: Kelly Criterion
+Tags: position_sizing, kelly
+Content:
+Position size: f = (bp - q) / b where b=odds, p=win_prob. Optimal bankroll fraction.
+
+============================================================
+Title: False Positive Reduction
+Tags: false_positives, filtering
+Content:
+Require: exact entity match, aligned settlement timing, min $10k volume.
+
+============================================================
+Title: Slippage Model
+Tags: liquidity, slippage
+Content:
+Low liquidity = high slippage. Filter: volume >$50k. Large orders (>1k) impact price.
+
+============================================================
+Title: Semantic Similarity
+Tags: matching, semantic
+Content:
+Beyond string match: use embeddings, TF-IDF, or transformers for paraphrase detection.

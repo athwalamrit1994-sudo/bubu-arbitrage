@@ -1,0 +1,80 @@
+```python
+<<<<<<< SEARCH
+def find_arbitrage(
+    kalshi_markets: List[Dict[str, Any]], 
+    polymarket_markets: List[Dict[str, Any]],
+    config: Optional[Dict] = None
+) -> List[Dict[str, Any]]:
+    """
+    Baseline arbitrage detection algorithm.
+    """
+    config = config or {}
+    min_spread = config.get("min_spread", 0.03)
+    min_similarity = config.get("min_similarity", 0.5)
+=======
+def find_arbitrage(
+    kalshi_markets: List[Dict[str, Any]], 
+    polymarket_markets: List[Dict[str, Any]],
+    config: Optional[Dict] = None
+) -> List[Dict[str, Any]]:
+    """
+    Enhanced arbitrage detection with entity extraction and embedding similarity.
+    """
+    config = config or {}
+    min_spread = config.get("min_spread", 0.03)
+    min_similarity = config.get("min_similarity", 0.4)  # Lower for better recall
+>>>>>>> REPLACE
+```
+
+```python
+<<<<<<< SEARCH
+            # Basic similarity
+            score = SequenceMatcher(None, k_title.lower(), p_question.lower()).ratio()
+            
+            # Keyword matching bonus
+            key_terms = {'yes', 'wins', 'win', 'over', 'under', 'vs', 'defeats', 
+                        'beats', 'tonight', 'today', 'tomorrow', 'championship',
+                        'game', 'score', 'election', 'announce'}
+            words_k = set(k_title.lower().split())
+            words_p = set(p_question.lower().split())
+            
+            common_key = words_k & words_p & key_terms
+            if common_key:
+                score += 0.1 * len(common_key) / max(len(words_k & key_terms), 1)
+            
+            # Entity matching
+            entities = {'knueppel', 'henderson', 'schwarber', 'lakers', 'new york', 
+                       'booker', 'ball', 'election', 'bitcoin', 'fed'}
+            if words_k & entities and words_p & entities:
+                score += 0.15
+=======
+            # Enhanced similarity with entity extraction
+            score = SequenceMatcher(None, k_title.lower(), p_question.lower()).ratio()
+            
+            # Extract entities (names, teams, events)
+            words_k = set(k_title.lower().replace(':', ' ').replace(',', ' ').split())
+            words_p = set(p_question.lower().replace('?', ' ').split())
+            
+            # Entity dictionary
+            entities = {
+                'players': {'knueppel', 'henderson', 'schwarber', 'booker', 'ball', 'kon'},
+                'teams': {'lakers', 'new york', 'yankees', 'dodgers'},
+                'events': {'election', 'bitcoin', 'fed', 'championship', 'tonight'}
+            }
+            
+            # Entity matching with fuzzy
+            for cat, ents in entities.items():
+                k_matches = words_k & ents
+                p_matches = words_p & ents
+                if k_matches and p_matches:
+                    # Bonus for matching same category
+                    score += 0.2 * len(k_matches & p_matches) / max(len(k_matches), len(p_matches), 1)
+            
+            # Temporal matching (check for time keywords)
+            time_keywords = {'tonight', 'today', 'tomorrow', 'yesterday'}
+            k_time = words_k & time_keywords
+            p_time = words_p & time_keywords
+            if k_time and p_time and k_time == p_time:
+                score += 0.1  # Same time frame
+>>>>>>> REPLACE
+```

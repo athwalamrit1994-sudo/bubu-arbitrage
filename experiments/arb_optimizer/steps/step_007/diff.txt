@@ -1,0 +1,60 @@
+```python
+<<<<<<< SEARCH
+                if net_profit > 0:
+                    action = "BUY_KALSHI_SELL_POLY" if k_yes < p_yes else "SELL_KALSHI_BUY_POLY"
+                    
+                    opportunities.append({
+                        "kalshi_market": k,
+                        "polymarket_market": best_match,
+                        "match_confidence": round(best_score, 3),
+                        "spread": round(spread, 4),
+                        "expected_profit": round(net_profit, 4),
+                        "recommended_action": action,
+                        "risk_score": 0.5  # Fixed, not adaptive
+                    })
+=======
+                if net_profit > 0:
+                    action = "BUY_KALSHI_SELL_POLY" if k_yes < p_yes else "SELL_KALSHI_BUY_POLY"
+                    
+                    # Calculate risk score
+                    risk_score = 1.0
+                    risk_factors = []
+                    
+                    # Confidence risk
+                    if best_score < 0.6:
+                        risk_score -= 0.2
+                        risk_factors.append("low_confidence")
+                    
+                    # Liquidity risk
+                    k_vol = float(k.get("volume_24h", 0))
+                    p_vol = float(best_match.get("volume", "0").replace(',', '') or 0)
+                    
+                    if k_vol < 50000:
+                        risk_score -= 0.15
+                        risk_factors.append("low_kalshi_volume")
+                    if p_vol < 50000:
+                        risk_score -= 0.15
+                        risk_factors.append("low_pm_volume")
+                    
+                    # Profit margin cushion
+                    if net_profit < 0.02:
+                        risk_score -= 0.1
+                        risk_factors.append("thin_margin")
+                    
+                    # Kelly position sizing
+                    kelly = net_profit / (spread + 0.01)  # Simplified Kelly
+                    kelly = min(kelly, 0.25)  # Cap at 25%
+                    
+                    opportunities.append({
+                        "kalshi_market": k,
+                        "polymarket_market": best_match,
+                        "match_confidence": round(best_score, 3),
+                        "spread": round(spread, 4),
+                        "expected_profit": round(net_profit, 4),
+                        "recommended_action": action,
+                        "risk_score": round(max(0, risk_score), 3),
+                        "risk_factors": risk_factors,
+                        "kelly_fraction": round(kelly, 3)
+                    })
+>>>>>>> REPLACE
+```

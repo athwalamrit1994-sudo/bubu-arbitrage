@@ -1,0 +1,19 @@
+{
+  "status": "running",
+  "session_type": "24-hour paper trading",
+  "start_time": "2026-04-17T16:57:50",
+  "estimated_end": "2026-04-18T16:57:50",
+  "pid": "47597",
+  "log_file": "trading_24h.log",
+  "config": {
+    "mode": "paper",
+    "interval_seconds": 60,
+    "kalshi_markets": 563,
+    "polymarket_markets": 20
+  },
+  "monitor_commands": {
+    "view_log": "tail -f trading_24h.log",
+    "check_status": "ps aux | grep production_trader",
+    "view_summary": "tail -100 trading_24h.log | grep -E '(arbitrage|profit|cycles)'"
+  }
+}

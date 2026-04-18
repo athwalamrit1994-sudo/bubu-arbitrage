@@ -1,0 +1,177 @@
+[
+  {
+    "kalshi_market": {
+      "ticker": "KXMVECHALLENGE",
+      "title": "yes New York wins championship",
+      "status": "active",
+      "yes_ask_dollars": 0.48,
+      "no_bid_dollars": 0.52,
+      "volume_24h_fp": "100000"
+    },
+    "polymarket_market": {
+      "id": "pm-003",
+      "question": "Will New York win the championship this year?",
+      "slug": "new-york-championship",
+      "active": true,
+      "volume": "150000",
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.42
+        },
+        {
+          "name": "No",
+          "price": 0.58
+        }
+      ]
+    },
+    "action": "SELL_KALSHI_BUY_POLY",
+    "outcome": "Yes",
+    "kalshi_price": 0.48,
+    "polymarket_price": 0.42,
+    "spread": 14.29,
+    "potential_profit": 12.86,
+    "recommendation": "Sell YES on Kalshi at 0.48, Buy YES on PM at 0.42",
+    "similarity": 0.74
+  },
+  {
+    "kalshi_market": {
+      "ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S20269B00A1C65D0-14C78DDC0A5",
+      "title": "yes Kon Knueppel: 2+,yes Devin Booker: 1+,yes LaMelo Ball: 6+",
+      "status": "active",
+      "yes_ask_dollars": 0.55,
+      "no_bid_dollars": 0.45,
+      "volume_24h_fp": "50000"
+    },
+    "polymarket_market": {
+      "id": "pm-001",
+      "question": "Will Kon Knueppel score 2+ in tonight's game?",
+      "slug": "kon-knueppel-2-plus",
+      "active": true,
+      "volume": "55000",
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.62
+        },
+        {
+          "name": "No",
+          "price": 0.38
+        }
+      ]
+    },
+    "action": "BUY_KALSHI_SELL_POLY",
+    "outcome": "Yes",
+    "kalshi_price": 0.55,
+    "polymarket_price": 0.62,
+    "spread": 12.73,
+    "potential_profit": 11.45,
+    "recommendation": "Buy YES on Kalshi at 0.55, Sell YES on PM at 0.62",
+    "similarity": 0.73
+  },
+  {
+    "kalshi_market": {
+      "ticker": "KXMVEPOLITICS",
+      "title": "yes Election result announced today",
+      "status": "active",
+      "yes_ask_dollars": 0.72,
+      "no_bid_dollars": 0.28,
+      "volume_24h_fp": "120000"
+    },
+    "polymarket_market": {
+      "id": "pm-005",
+      "question": "Election results announced today?",
+      "slug": "election-results-today",
+      "active": true,
+      "volume": "130000",
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.65
+        },
+        {
+          "name": "No",
+          "price": 0.35
+        }
+      ]
+    },
+    "action": "SELL_KALSHI_BUY_POLY",
+    "outcome": "Yes",
+    "kalshi_price": 0.72,
+    "polymarket_price": 0.65,
+    "spread": 10.77,
+    "potential_profit": 9.69,
+    "recommendation": "Sell YES on Kalshi at 0.72, Buy YES on PM at 0.65",
+    "similarity": 1.0
+  },
+  {
+    "kalshi_market": {
+      "ticker": "KXMVECROSSCATEGORY-S20261DEDBA770C0-3C7D26AF0FD",
+      "title": "yes Gunnar Henderson: 1+,yes Kyle Schwarber: 1+",
+      "status": "active",
+      "yes_ask_dollars": 0.6,
+      "no_bid_dollars": 0.4,
+      "volume_24h_fp": "75000"
+    },
+    "polymarket_market": {
+      "id": "pm-002",
+      "question": "Will Gunnar Henderson hit 1+ home run today?",
+      "slug": "gunnar-henderson-homer",
+      "active": true,
+      "volume": "80000",
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.55
+        },
+        {
+          "name": "No",
+          "price": 0.45
+        }
+      ]
+    },
+    "action": "SELL_KALSHI_BUY_POLY",
+    "outcome": "Yes",
+    "kalshi_price": 0.6,
+    "polymarket_price": 0.55,
+    "spread": 9.09,
+    "potential_profit": 8.18,
+    "recommendation": "Sell YES on Kalshi at 0.60, Buy YES on PM at 0.55",
+    "similarity": 0.77
+  },
+  {
+    "kalshi_market": {
+      "ticker": "KXMVESPORTSEXTENDED",
+      "title": "yes Lakers win game tonight",
+      "status": "active",
+      "yes_ask_dollars": 0.65,
+      "no_bid_dollars": 0.35,
+      "volume_24h_fp": "80000"
+    },
+    "polymarket_market": {
+      "id": "pm-004",
+      "question": "Lakers to win tonight's game?",
+      "slug": "lakers-win-tonight",
+      "active": true,
+      "volume": "90000",
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.7
+        },
+        {
+          "name": "No",
+          "price": 0.3
+        }
+      ]
+    },
+    "action": "BUY_KALSHI_SELL_POLY",
+    "outcome": "Yes",
+    "kalshi_price": 0.65,
+    "polymarket_price": 0.7,
+    "spread": 7.69,
+    "potential_profit": 6.92,
+    "recommendation": "Buy YES on Kalshi at 0.65, Sell YES on PM at 0.70",
+    "similarity": 0.92
+  }
+]

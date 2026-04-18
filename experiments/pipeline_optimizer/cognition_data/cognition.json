@@ -1,0 +1,98 @@
+[
+  {
+    "title": "End-to-End Optimization",
+    "content": "Global optimization beats component optimization. Each step's output is next step's input.",
+    "tags": [
+      "pipeline",
+      "global"
+    ]
+  },
+  {
+    "title": "Unified Cache",
+    "content": "Share across stages: raw data, derived features, results. Invalidate on market close.",
+    "tags": [
+      "cache",
+      "shared"
+    ]
+  },
+  {
+    "title": "Streaming",
+    "content": "Process as data arrives. Early exit on high-value opportunities. Parallel streams.",
+    "tags": [
+      "streaming",
+      "performance"
+    ]
+  },
+  {
+    "title": "Feedback Loop",
+    "content": "Learn from execution: actual vs expected profit \u2192 update models. Continuous online learning.",
+    "tags": [
+      "learning",
+      "feedback"
+    ]
+  },
+  {
+    "title": "Circuit Breakers",
+    "content": "drawdown >10% \u2192 stop, consecutive_losses >5 \u2192 reduce size, api_errors >100 \u2192 fallback.",
+    "tags": [
+      "circuit_breaker",
+      "safety"
+    ]
+  },
+  {
+    "title": "Graceful Degradation",
+    "content": "If PM down \u2192 Kalshi-only. If risk model fails \u2192 conservative defaults.",
+    "tags": [
+      "degradation",
+      "continuity"
+    ]
+  },
+  {
+    "title": "Latency Minimization",
+    "content": "Async I/O, pre-computed tables, avoid serialization, hot path optimization.",
+    "tags": [
+      "latency",
+      "performance"
+    ]
+  },
+  {
+    "title": "Portfolio Management",
+    "content": "Track: exposure per outcome, correlation matrix, capital allocation, max drawdown.",
+    "tags": [
+      "portfolio",
+      "management"
+    ]
+  },
+  {
+    "title": "Dynamic Strategy",
+    "content": "High vol \u2192 momentum. Low vol \u2192 mean reversion. High liq \u2192 large positions.",
+    "tags": [
+      "strategy",
+      "dynamic"
+    ]
+  },
+  {
+    "title": "Monitoring",
+    "content": "Track: latency, error rates, win/loss, Sharpe, drawdown. Alert on anomalies.",
+    "tags": [
+      "monitoring",
+      "metrics"
+    ]
+  },
+  {
+    "title": "Risk-Aware Execution",
+    "content": "Batch orders to reduce fees. Prioritize by profit/risk. Correlation-aware sizing.",
+    "tags": [
+      "execution",
+      "risk"
+    ]
+  },
+  {
+    "title": "Adaptation",
+    "content": "Tune thresholds: more capital \u2192 lower threshold, cold streak \u2192 higher threshold.",
+    "tags": [
+      "adaptive",
+      "thresholds"
+    ]
+  }
+]

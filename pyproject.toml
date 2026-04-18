@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "arbitrage-system"
+version = "0.1.0"
+description = "High-frequency arbitrage trading system for Kalshi and Polymarket"
+authors = ["Bubu <bubu@qwenpaw.io>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pydantic = "^2.0"
+requests = "^2.31"
+cryptography = "^42.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4"
+pytest-asyncio = "^0.21.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

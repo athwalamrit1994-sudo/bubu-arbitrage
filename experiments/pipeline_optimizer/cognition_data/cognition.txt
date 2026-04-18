@@ -1,0 +1,72 @@
+
+============================================================
+Title: End-to-End Optimization
+Tags: pipeline, global
+Content:
+Global optimization beats component optimization. Each step's output is next step's input.
+
+============================================================
+Title: Unified Cache
+Tags: cache, shared
+Content:
+Share across stages: raw data, derived features, results. Invalidate on market close.
+
+============================================================
+Title: Streaming
+Tags: streaming, performance
+Content:
+Process as data arrives. Early exit on high-value opportunities. Parallel streams.
+
+============================================================
+Title: Feedback Loop
+Tags: learning, feedback
+Content:
+Learn from execution: actual vs expected profit → update models. Continuous online learning.
+
+============================================================
+Title: Circuit Breakers
+Tags: circuit_breaker, safety
+Content:
+drawdown >10% → stop, consecutive_losses >5 → reduce size, api_errors >100 → fallback.
+
+============================================================
+Title: Graceful Degradation
+Tags: degradation, continuity
+Content:
+If PM down → Kalshi-only. If risk model fails → conservative defaults.
+
+============================================================
+Title: Latency Minimization
+Tags: latency, performance
+Content:
+Async I/O, pre-computed tables, avoid serialization, hot path optimization.
+
+============================================================
+Title: Portfolio Management
+Tags: portfolio, management
+Content:
+Track: exposure per outcome, correlation matrix, capital allocation, max drawdown.
+
+============================================================
+Title: Dynamic Strategy
+Tags: strategy, dynamic
+Content:
+High vol → momentum. Low vol → mean reversion. High liq → large positions.
+
+============================================================
+Title: Monitoring
+Tags: monitoring, metrics
+Content:
+Track: latency, error rates, win/loss, Sharpe, drawdown. Alert on anomalies.
+
+============================================================
+Title: Risk-Aware Execution
+Tags: execution, risk
+Content:
+Batch orders to reduce fees. Prioritize by profit/risk. Correlation-aware sizing.
+
+============================================================
+Title: Adaptation
+Tags: adaptive, thresholds
+Content:
+Tune thresholds: more capital → lower threshold, cold streak → higher threshold.

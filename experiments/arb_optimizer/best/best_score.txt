@@ -1,0 +1,3 @@
+Step: 1
+Score: -1.5
+File: /Users/pb-41/.qwenpaw/workspaces/default/arbitrage_system/experiments/arb_optimizer/best/best_step_001.py

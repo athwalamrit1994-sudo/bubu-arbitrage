@@ -1,0 +1,83 @@
+[
+  {
+    "title": "Prediction Market Arbitrage",
+    "content": "Arbitrage exploits price differences for the same event. Key: (1) same outcome priced differently, (2) both settle to same result, (3) fees < profit, (4) sufficient liquidity.",
+    "tags": [
+      "arbitrage",
+      "basics",
+      "pm"
+    ]
+  },
+  {
+    "title": "Kalshi Fees",
+    "content": "Kalshi: 0.5% trading + 0.5% settlement = 1% total. Fast settlement (hours). Prices 0.01-0.99.",
+    "tags": [
+      "kalshi",
+      "fees"
+    ]
+  },
+  {
+    "title": "Polymarket Fees",
+    "content": "Polymarket: 2% taker fee. Can take days to settle. Prices 0-1 (probabilities).",
+    "tags": [
+      "polymarket",
+      "fees"
+    ]
+  },
+  {
+    "title": "Entity Extraction",
+    "content": "Extract named entities (player names, teams, events) for matching. Use NER or keyword lists.",
+    "tags": [
+      "matching",
+      "entities"
+    ]
+  },
+  {
+    "title": "Fee Model",
+    "content": "Net = gross_spread - 1% (Kalshi) - 2% (PM) - slippage. Break-even ~3.5%. Profitable >5%.",
+    "tags": [
+      "fees",
+      "profit"
+    ]
+  },
+  {
+    "title": "Adaptive Thresholds",
+    "content": "Adjust thresholds based on: volatility, time to expiration, historical win rate.",
+    "tags": [
+      "thresholds",
+      "adaptive"
+    ]
+  },
+  {
+    "title": "Kelly Criterion",
+    "content": "Position size: f = (bp - q) / b where b=odds, p=win_prob. Optimal bankroll fraction.",
+    "tags": [
+      "position_sizing",
+      "kelly"
+    ]
+  },
+  {
+    "title": "False Positive Reduction",
+    "content": "Require: exact entity match, aligned settlement timing, min $10k volume.",
+    "tags": [
+      "false_positives",
+      "filtering"
+    ]
+  },
+  {
+    "title": "Slippage Model",
+    "content": "Low liquidity = high slippage. Filter: volume >$50k. Large orders (>1k) impact price.",
+    "tags": [
+      "liquidity",
+      "slippage"
+    ]
+  },
+  {
+    "title": "Semantic Similarity",
+    "content": "Beyond string match: use embeddings, TF-IDF, or transformers for paraphrase detection.",
+    "tags": [
+      "matching",
+      "semantic"
+    ]
+  }
+]

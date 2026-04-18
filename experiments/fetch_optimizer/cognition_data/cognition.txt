@@ -1,0 +1,48 @@
+
+============================================================
+Title: Multi-Strategy Fallback
+Tags: fallback, reliability
+Content:
+Try: (1) Official API, (2) Public endpoint, (3) CSV snapshot, (4) WebSocket. Stop on first success.
+
+============================================================
+Title: Kalshi Rate Limits
+Tags: kalshi, rate_limit
+Content:
+Kalshi: ~10 req/sec. Use X-RateLimit-Remaining header. Exponential backoff on 429.
+
+============================================================
+Title: Polymarket Workarounds
+Tags: polymarket, workaround
+Content:
+Cloudflare blocks gamma-api. Try: alternate endpoints, GraphQL, CSV snapshots.
+
+============================================================
+Title: Smart Caching
+Tags: caching, ttl
+Content:
+TTL: active markets 1 min, recent closed 1 hour, metadata 1 day. Key: exchange_ticker_time.
+
+============================================================
+Title: Parallel Fetching
+Tags: parallel, performance
+Content:
+Fetch both exchanges concurrently. Use ThreadPoolExecutor or asyncio.
+
+============================================================
+Title: Circuit Breaker
+Tags: circuit_breaker, reliability
+Content:
+If error rate >50%, pause 5 min. Prevents hammering failed API.
+
+============================================================
+Title: Selective Fetching
+Tags: filtering, selective
+Content:
+Skip: closed >7 days, volume <$1k. Prioritize: active, high volume.
+
+============================================================
+Title: Error Recovery
+Tags: errors, recovery
+Content:
+Handle: 403 (try fallback), 404 (remove from set), 429 (back off), 500 (retry).

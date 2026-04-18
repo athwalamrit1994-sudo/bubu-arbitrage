@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Multi-Strategy Fallback",
+    "content": "Try: (1) Official API, (2) Public endpoint, (3) CSV snapshot, (4) WebSocket. Stop on first success.",
+    "tags": [
+      "fallback",
+      "reliability"
+    ]
+  },
+  {
+    "title": "Kalshi Rate Limits",
+    "content": "Kalshi: ~10 req/sec. Use X-RateLimit-Remaining header. Exponential backoff on 429.",
+    "tags": [
+      "kalshi",
+      "rate_limit"
+    ]
+  },
+  {
+    "title": "Polymarket Workarounds",
+    "content": "Cloudflare blocks gamma-api. Try: alternate endpoints, GraphQL, CSV snapshots.",
+    "tags": [
+      "polymarket",
+      "workaround"
+    ]
+  },
+  {
+    "title": "Smart Caching",
+    "content": "TTL: active markets 1 min, recent closed 1 hour, metadata 1 day. Key: exchange_ticker_time.",
+    "tags": [
+      "caching",
+      "ttl"
+    ]
+  },
+  {
+    "title": "Parallel Fetching",
+    "content": "Fetch both exchanges concurrently. Use ThreadPoolExecutor or asyncio.",
+    "tags": [
+      "parallel",
+      "performance"
+    ]
+  },
+  {
+    "title": "Circuit Breaker",
+    "content": "If error rate >50%, pause 5 min. Prevents hammering failed API.",
+    "tags": [
+      "circuit_breaker",
+      "reliability"
+    ]
+  },
+  {
+    "title": "Selective Fetching",
+    "content": "Skip: closed >7 days, volume <$1k. Prioritize: active, high volume.",
+    "tags": [
+      "filtering",
+      "selective"
+    ]
+  },
+  {
+    "title": "Error Recovery",
+    "content": "Handle: 403 (try fallback), 404 (remove from set), 429 (back off), 500 (retry).",
+    "tags": [
+      "errors",
+      "recovery"
+    ]
+  }
+]
